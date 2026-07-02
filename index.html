@@ -2711,7 +2711,6 @@
             document.getElementById('set_emergency_months').value=window.workspaceMeta.emergencyMonths;
             document.getElementById('set_max_dti').value=window.workspaceMeta.maxDti;
             document.getElementById('workspaceTitleDisplay').textContent=window.workspaceMeta.name;
-
             let localTheme = localStorage.getItem('egyup_theme_choice') || 'light';
             document.documentElement.setAttribute('data-bs-theme', localTheme);
             document.getElementById('darkModeBtn').innerHTML = localTheme === 'dark' ? '<i class="bi bi-sun-fill text-warning"></i>' : '<i class="bi bi-moon-fill"></i>';
